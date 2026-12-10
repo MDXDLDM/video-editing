@@ -1,0 +1,53 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- 测试与缓存 ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 本项目产物 ----
+# plan 生成的剪辑决策文件
+*.edl.json
+# render / run 生成的成片
+*.cut.*
+# 临时输出
+*.tmp
+*.log
+
+# ---- 素材文件（体积大，不入库）----
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.m4v
+*.wav
+*.mp3
+*.aac
+*.m4a
+*.flac
